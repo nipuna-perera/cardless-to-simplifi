@@ -1,0 +1,6 @@
+transaction date,settled date,type,status,payee,amount,category
+2024-01-15,2024-01-16,debit,completed,Starbucks,-$5.25,Food & Dining
+2024-01-14,2024-01-15,debit,completed,Shell Gas Station,-$45.00,Gas & Fuel
+2024-01-13,2024-01-14,credit,completed,Salary Deposit,$2500.00,Income
+2024-01-12,2024-01-13,debit,completed,Amazon,-$89.99,Shopping
+2024-01-11,2024-01-12,debit,completed,Grocery Store,-$156.78,Groceries
